@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #f0f2f5;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.icon {
+  font-size: 36px;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #888;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+}
+
+.field input {
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  color: #1a1a1a;
+  background: #fff;
+  transition: border-color 0.15s;
+  width: 100%;
+}
+
+.field input:focus {
+  border-color: #534ab7;
+}
+
+.field input.invalid {
+  border-color: #c0392b;
+  background: #fff5f5;
+}
+
+.field-err {
+  font-size: 11px;
+  color: #c0392b;
+  min-height: 14px;
+}
+
+#btn {
+  width: 100%;
+  padding: 11px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 8px;
+  color: #1a1a1a;
+  transition: background 0.15s;
+}
+
+#btn:hover {
+  background: #f4f4f4;
+}
+
+#btn:active {
+  transform: scale(0.98);
+}
+
+.result {
+  margin-top: 1.5rem;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+  display: none;
+}
+
+.result-media {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #f9f9f9;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.result-label {
+  font-size: 13px;
+  color: #666;
+}
+
+.result-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.result-status {
+  padding: 14px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+.status-aprovado {
+  background: #eaf3de;
+  color: #3b6d11;
+}
+
+.status-recuperacao {
+  background: #faeeda;
+  color: #854f0b;
+}
+
+.status-reprovado {
+  background: #fcebeb;
+  color: #a32d2d;
+}

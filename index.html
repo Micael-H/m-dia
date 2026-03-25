@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Notas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="icon">🎓</div>
+      <h1 class="title">Boletim do Aluno</h1>
+      <p class="subtitle">Insira as três notas para calcular a média</p>
+    </div>
+
+    <div class="fields">
+      <div class="field">
+        <label for="nota1">Nota 1</label>
+        <input type="number" id="nota1" placeholder="0 – 10" min="0" max="10" step="0.1" />
+        <span class="field-err" id="err1"></span>
+      </div>
+      <div class="field">
+        <label for="nota2">Nota 2</label>
+        <input type="number" id="nota2" placeholder="0 – 10" min="0" max="10" step="0.1" />
+        <span class="field-err" id="err2"></span>
+      </div>
+      <div class="field">
+        <label for="nota3">Nota 3</label>
+        <input type="number" id="nota3" placeholder="0 – 10" min="0" max="10" step="0.1" />
+        <span class="field-err" id="err3"></span>
+      </div>
+    </div>
+
+    <button id="btn" onclick="calcular()">Calcular média</button>
+
+    <div class="result" id="result">
+      <div class="result-media">
+        <span class="result-label">Média final</span>
+        <span class="result-value" id="r-media"></span>
+      </div>
+      <div class="result-status" id="r-status"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
